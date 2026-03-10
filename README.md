@@ -18,7 +18,7 @@ This swagger file used to generate the file is from [Apis.Guru](https://apis.gur
 
 ## Installation & Usage
 
-### pub.dev
+### pub.dev NOT AVAILABLE
 To use the package from [pub.dev](https://pub.dev), please include the following in pubspec.yaml
 ```yaml
 dependencies:
